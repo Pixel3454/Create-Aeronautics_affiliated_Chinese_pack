@@ -1,0 +1,75 @@
+{
+  "item.createclothes.crown": "皇冠",
+  "item.createclothes.bucket_hat": "渔夫帽",
+  "item.createclothes.cap": "棒球帽",
+
+  "item.createclothes.officer_cap": "军官帽",
+  "item.createclothes.officer_tunic": "军官制服上衣",
+
+  "item.createclothes.tricorn": "三角帽",
+  "item.createclothes.redcoat": "红色军装",
+
+  "item.createclothes.black_boots": "黑色靴子",
+  "item.createclothes.gray_boots": "灰色靴子",
+  "item.createclothes.brown_boots": "棕色靴子",
+  "item.createclothes.green_boots": "绿色靴子",
+
+  "item.createclothes.plains_helmet": "平原头盔",
+  "item.createclothes.plains_tunic": "平原上衣",
+  "item.createclothes.plains_pants": "平原裤子",
+  "item.createclothes.plains_boots": "平原靴子",
+
+  "item.createclothes.forest_helmet": "森林头盔",
+  "item.createclothes.forest_vest": "森林背心",
+  "item.createclothes.forest_pants": "森林裤子",
+  "item.createclothes.forest_boots": "森林靴子",
+
+  "item.createclothes.taiga_helmet": "针叶林头盔",
+  "item.createclothes.taiga_tunic": "针叶林上衣",
+  "item.createclothes.taiga_pants": "针叶林裤子",
+  "item.createclothes.taiga_boots": "针叶林靴子",
+
+  "item.createclothes.savanna_helmet": "热带草原头盔",
+  "item.createclothes.savanna_tunic": "热带草原上衣",
+  "item.createclothes.savanna_pants": "热带草原裤子",
+  "item.createclothes.savanna_boots": "热带草原靴子",
+
+  "item.createclothes.desert_helmet": "沙漠头盔",
+  "item.createclothes.desert_tunic": "沙漠上衣",
+  "item.createclothes.desert_pants": "沙漠裤子",
+  "item.createclothes.desert_boots": "沙漠靴子",
+
+  "item.createclothes.snow_helmet": "雪地头盔",
+  "item.createclothes.snow_coat": "雪地大衣",
+  "item.createclothes.snow_pants": "雪地裤子",
+  "item.createclothes.snow_boots": "雪地靴子",
+
+  "item.createclothes.water_helmet": "水域头盔",
+  "item.createclothes.water_tunic": "水域上衣",
+  "item.createclothes.water_pants": "水域裤子",
+  "item.createclothes.water_boots": "水域靴子",
+
+  "item.createclothes.mesa_helmet": "平顶山头盔",
+  "item.createclothes.mesa_tunic": "平顶山上衣",
+  "item.createclothes.mesa_pants": "平顶山裤子",
+  "item.createclothes.mesa_boots": "平顶山靴子",
+
+  "item.createclothes.dirt_helmet": "泥土头盔",
+  "item.createclothes.dirt_tunic": "泥土上衣",
+  "item.createclothes.dirt_pants": "泥土裤子",
+  "item.createclothes.dirt_boots": "泥土靴子",
+
+  "item.createclothes.cloth": "布料",
+  "item.createclothes.sturdy_cloth": "坚固布料",
+  "item.createclothes.plains_cloth": "平原布料",
+  "item.createclothes.forest_cloth": "森林布料",
+  "item.createclothes.taiga_cloth": "针叶林布料",
+  "item.createclothes.savanna_cloth": "热带草原布料",
+  "item.createclothes.desert_cloth": "沙漠布料",
+  "item.createclothes.snow_cloth": "雪地布料",
+  "item.createclothes.water_cloth": "水域布料",
+  "item.createclothes.mesa_cloth": "平顶山布料",
+  "item.createclothes.dirt_cloth": "泥土布料",
+
+  "creativetab.create_clothes": "机械动力：服饰工艺"
+}

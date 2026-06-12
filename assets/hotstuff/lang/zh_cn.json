@@ -1,0 +1,27 @@
+{
+  "itemGroup.hotstuff": "霍特的航空设备",
+  "hotstuff.configuration.title": "霍特的航空设备 设置",
+  "hotstuff.configuration.section.hotstuff.common.toml": "霍特的航空设备 设置",
+  "hotstuff.configuration.section.hotstuff.common.toml.title": "霍特的航空设备 设置",
+  "block.hotstuff.redstone_levitite": "红石浮空水晶",
+  "block.hotstuff.link_relay": "无线红石中继器",
+  "block.hotstuff.analog_torsion_spring": "模拟扭力弹簧",
+  "block.hotstuff.copycat_sail": "伪装风帆",
+  "block.hotstuff.copycat_symmetric_sail": "伪装对称风帆",
+
+  "block.hotstuff.copycat_sail.tooltip.summary": "可将任意完整方块转化为风帆。",
+  "block.hotstuff.copycat_sail.tooltip.condition1": "手持方块右键点击时",
+  "block.hotstuff.copycat_sail.tooltip.behaviour1": "尽可能将手持物品设为材质。再次点击可切换朝向/激活状态。使用扳手重置材质。",
+
+  "block.hotstuff.copycat_symmetric_sail.tooltip.summary": "可将任意完整方块转化为对称风帆。",
+  "block.hotstuff.copycat_symmetric_sail.tooltip.condition1": "手持方块右键点击时",
+  "block.hotstuff.copycat_symmetric_sail.tooltip.behaviour1": "尽可能将手持物品设为材质。再次点击可切换朝向/激活状态。使用扳手重置材质。",
+
+  "block.hotstuff.redstone_levitite.tooltip.summary": "在浮空混合物上方放置红石火把即可获得",
+  "block.hotstuff.redstone_levitite.tooltip.condition1": "被红石激活时",
+  "block.hotstuff.redstone_levitite.tooltip.behaviour1": "表现为普通浮空水晶",
+
+  "block.hotstuff.link_relay.tooltip.summary": "将输入无线红石映射为输出频率，可存储无限组映射。",
+
+  "block.hotstuff.analog_torsion_spring.tooltip.summary": "红石信号强度控制最大角度（为设定角度的比例）。信号强度拉满时，效果与扭力弹簧完全一致"
+}
